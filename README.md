@@ -4,11 +4,11 @@
 
 **화면 캡처, 이미지 편집, GIF 녹화를 한곳에서 사용하는 Windows x64 프로그램입니다.**
 
-> 게임 HUD·툴팁 캡처 수정 후보를 추가했습니다. 내부 제품 버전은 1.0.0이며, 후보 태그는 `v1.0.0-hudfix-20261201`입니다. Windows 11·RTX 5080에서 자동 회귀, 설치·업데이트·제거와 일부 실게임 캡처를 검증했습니다. 전체 범위와 미실시 항목은 [검증 결과](docs/VALIDATION-20261201.md)를 확인하세요. 기존 v1.0.0은 이전 파일의 배포 기록으로 남겨 둡니다.
+> 최신 업데이트에서는 게임 HUD·툴팁 캡처, HDR 색상 처리 및 캡처 안정성을 개선했습니다.
 
 ## 다운로드
 
-[공식 Releases](https://github.com/cubericka/EzCap/releases)에서 **EzCap 1.0.0 HUD·툴팁 수정 후보**(`v1.0.0-hudfix-20261201`)의 **`EzCap.1.0.exe`**를 받으세요. 파일명은 1.0, 내부 제품 버전은 1.0.0입니다. 이전 v1.0.0 파일과 내용이 다르므로 같은 릴리스의 해시를 확인하세요.
+[최신 배포본 다운로드](https://github.com/cubericka/EzCap/releases/tag/v1.0.0-hudfix-20261201)에서 `EzCap.1.0.exe`를 받으세요. 내부 제품 버전은 1.0.0입니다. 이전 배포본과 파일명이 같으므로 같은 릴리스의 `SHA256SUMS.txt`로 구별하세요.
 
 일반 사용자는 설치 EXE 하나만 필요합니다. GitHub의 자동 생성된 `Source code (zip)`은 해당 태그 시점의 공개 안내 자료이며, 프로그램 전체 소스나 설치 파일이 아닙니다. 현재 해시는 Release에 첨부된 `SHA256SUMS.txt`를 사용하세요. 최신 안내는 main에 있습니다. 프로그램 전체 소스는 공개하지 않습니다.
 
@@ -21,11 +21,9 @@
 - GIF 용량 예상과 저장 진행률·취소
 - 트레이 메뉴, 단축키, 백그라운드 실행, 환경설정
 
-아이콘은 실제 프로그램에서 사용하는 원본 리소스입니다. 공개 가능한 실제 EzCap 스크린샷은 아직 전달받지 않아 추가하지 않았습니다. 기능 화면을 재현한 가상 스크린샷은 사용하지 않습니다.
-
 ## 지원 환경과 설치
 
-- Windows x64용 빌드입니다. 실제 검증 환경은 Windows 11·RTX 5080·단일 2560×1440·100% 배율입니다. Windows 10, AMD·Intel 출력, 다중 모니터·다른 배율은 미검증입니다. [배포 안내](RELEASE-v1.0.0-hudfix-20261201.md)에서 범위를 확인하세요.
+- Windows x64용 빌드입니다. Windows 11·RTX 5080 환경에서 검증했습니다. 다른 환경의 검증 범위는 [지원 환경 및 제한사항](docs/VALIDATION-20261201.md)을 확인하세요.
 - 필요한 .NET 런타임은 설치 EXE에 포함됩니다. 별도 ZIP 해제나 .NET 다운로드가 필요하지 않습니다.
 - 현재 사용자용 설치입니다. 관리자 권한을 자동 요청하지 않으며 쓰기 가능한 설치 폴더를 선택해야 합니다.
 
@@ -73,7 +71,7 @@ Windows 설치된 앱 목록에서 **EzCap**을 제거합니다. **프로그램 
 
 이 배포 파일은 **코드 서명되지 않은 EXE**입니다. Windows SmartScreen이 알려지지 않은 앱 경고를 표시하거나 조직 정책이 실행을 차단할 수 있습니다. 공식 배포처와 해시를 확인하고, 보안 경고가 있으면 내용을 검토하세요. 보안 기능 비활성화나 우회는 안내하지 않습니다.
 
-최종 파일에 대한 **Windows Defender 사용자 지정 검사에서 위협이 검출되지 않았습니다**(검사 당시 정의 1.463.522.0). **SmartScreen 평판 검증은 미실시**입니다. 한 차례의 검사 결과가 모든 보안 제품·시점에서 같은 판단을 보장하지 않습니다. 해시 일치는 파일 동일성 검사이며 악성코드 검사를 대신하지 않습니다. 향후 정식 서명을 적용해도 경고가 반드시 사라지는 것은 아닙니다. [Microsoft 안내](https://learn.microsoft.com/en-us/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/)
+배포 파일의 Windows Defender 검사에서 위협이 검출되지 않았으나 SmartScreen 평판은 확인하지 않았습니다. 해시 일치는 파일 동일성 확인이며 악성코드 검사를 대신하지 않습니다. [Microsoft 안내](https://learn.microsoft.com/en-us/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/)
 
 ## 문제 해결 및 오류 보고
 
